@@ -58,3 +58,6 @@ v8.0.0:
 v9.0.0:
     min: 8.2.0
     max: null
+v9.0.1:
+    min: 8.2.0
+    max: null
