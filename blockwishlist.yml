@@ -28,3 +28,6 @@ v4.0.0:
 v4.0.1:
     min: 8.2.0
     max: null
+v4.0.2:
+    min: 8.2.0
+    max: null
