@@ -22,3 +22,6 @@ v3.3.2:
 v3.3.3:
     min: 1.7.2.0
     max: null
+v4.0.0:
+    min: 8.2.0
+    max: null
